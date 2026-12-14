@@ -1,5 +1,6 @@
-import Solution from './problems/concatenationOfArray'
+import Solution from './problems/containsDuplicate'
 
 const solution = new Solution()
 
-console.log(solution.getConcatenation([1,4,1,2]))
+console.log(solution.hasDuplicate([1, 2, 3, 3]))
+console.log(solution.hasDuplicate([1, 2, 3, 4]))
