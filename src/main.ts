@@ -1,7 +1,7 @@
-import Solution from './problems/validAnagram'
+import Solution from './problems/twoSum'
 
 const solution = new Solution()
 
-console.log(solution.isAnagram("racecar", "carrace"))
-console.log(solution.isAnagram("jar", "jam"))
-console.log(solution.isAnagram("x", "x"))
+console.log(solution.twoSum([3,4,5,6], 7))
+console.log(solution.twoSum([4,5,6], 10))
+console.log(solution.twoSum([5,5], 10))
