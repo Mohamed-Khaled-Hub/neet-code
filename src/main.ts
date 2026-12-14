@@ -1,7 +1,7 @@
-import Solution from './problems/twoSum'
+import Solution from './problems/longestCommonPrefix'
 
 const solution = new Solution()
 
-console.log(solution.twoSum([3,4,5,6], 7))
-console.log(solution.twoSum([4,5,6], 10))
-console.log(solution.twoSum([5,5], 10))
+console.log(solution.longestCommonPrefix(["bat","bag","bank","band"]))
+console.log(solution.longestCommonPrefix(["dance","dag","danger","damage"]))
+console.log(solution.longestCommonPrefix(["neet","feet"]))
