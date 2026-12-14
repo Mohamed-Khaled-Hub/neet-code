@@ -1,0 +1,12 @@
+{
+  "name": "neet-code",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "main": "tsx src/main.ts"
+  },
+  "devDependencies": {
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2"
+  }
+}
