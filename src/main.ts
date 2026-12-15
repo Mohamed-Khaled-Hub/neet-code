@@ -1,7 +1,7 @@
-import Solution from './problems/longestCommonPrefix'
+import Solution from './problems/groupAnagrams'
 
 const solution = new Solution()
 
-console.log(solution.longestCommonPrefix(["bat","bag","bank","band"]))
-console.log(solution.longestCommonPrefix(["dance","dag","danger","damage"]))
-console.log(solution.longestCommonPrefix(["neet","feet"]))
+console.log(solution.groupAnagrams(["act","pots","tops","cat","stop","hat"]))
+console.log(solution.groupAnagrams(["x"]))
+console.log(solution.groupAnagrams([""]))
