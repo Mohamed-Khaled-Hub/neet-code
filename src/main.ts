@@ -1,7 +1,7 @@
-import Solution from './problems/groupAnagrams'
+import Solution from './problems/removeElement'
 
 const solution = new Solution()
 
-console.log(solution.groupAnagrams(["act","pots","tops","cat","stop","hat"]))
-console.log(solution.groupAnagrams(["x"]))
-console.log(solution.groupAnagrams([""]))
+console.log(solution.removeElement([], 3))
+console.log(solution.removeElement([3,2,2,3], 3))
+console.log(solution.removeElement([0,1,2,2,3,0,4,2], 2))
