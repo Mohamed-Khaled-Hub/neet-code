@@ -1,6 +1,12 @@
-import Solution from './problems/majorityElement'
+import MyHashSet from "./problems/designHashSet"
 
-const solution = new Solution()
+const myHashSet = new MyHashSet()
 
-console.log(solution.majorityElement([5,5,1,1,1,5,5]))
-console.log(solution.majorityElement([2,2,2]))
+myHashSet.add(1)
+myHashSet.add(2)
+console.log(myHashSet.contains(1))
+console.log(myHashSet.contains(3))
+myHashSet.add(2)
+console.log(myHashSet.contains(2))
+myHashSet.remove(2)
+console.log(myHashSet.contains(2))
