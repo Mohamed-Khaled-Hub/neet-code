@@ -1,14 +1,11 @@
-import Solution from "./problems/sortColors"
+import Solution from "./problems/sortArray"
 
-const arrOne = [1,0,1,2]
-const arrTwo = [2,1,0]
-const arrThree = [1,0,1,2,0,1,2,2]
+const arrOne = [15,5,3,10,2,4]
+const arrTwo = [10,9,1,1,1,2,3,1]
+const arrThree = [5,10,2,1,3]
 
 const solution = new Solution()
 
-solution.sortColors(arrOne)
-solution.sortColors(arrTwo)
-solution.sortColors(arrThree)
-console.log(arrOne)
-console.log(arrTwo)
-console.log(arrThree)
+console.log(solution.sortArray(arrOne))
+console.log(solution.sortArray(arrTwo))
+console.log(solution.sortArray(arrThree))
