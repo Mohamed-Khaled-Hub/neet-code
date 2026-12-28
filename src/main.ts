@@ -1,13 +1,14 @@
-import MyHashMap from "./problems/designHashMap"
+import Solution from "./problems/sortColors"
 
-const myHashMap = new MyHashMap()
+const arrOne = [1,0,1,2]
+const arrTwo = [2,1,0]
+const arrThree = [1,0,1,2,0,1,2,2]
 
-myHashMap.put(1, 1)
-myHashMap.put(2, 2)
-console.log(myHashMap.get(1))
-console.log(myHashMap.get(2))
-console.log(myHashMap.get(3))
-myHashMap.put(2, 1)
-console.log(myHashMap.get(2))
-myHashMap.remove(2)
-console.log(myHashMap.get(2))
+const solution = new Solution()
+
+solution.sortColors(arrOne)
+solution.sortColors(arrTwo)
+solution.sortColors(arrThree)
+console.log(arrOne)
+console.log(arrTwo)
+console.log(arrThree)
