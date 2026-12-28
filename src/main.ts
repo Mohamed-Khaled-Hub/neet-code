@@ -1,11 +1,12 @@
-import Solution from "./problems/sortArray"
+import Solution from "./problems/topKFrequentElements"
 
-const arrOne = [15,5,3,10,2,4]
-const arrTwo = [10,9,1,1,1,2,3,1]
-const arrThree = [5,10,2,1,3]
+const arrOne = [1,2,2,3,3,3]
+const kOne = 2
+
+const arrTwo = [7,7]
+const kTwo = 1
 
 const solution = new Solution()
 
-console.log(solution.sortArray(arrOne))
-console.log(solution.sortArray(arrTwo))
-console.log(solution.sortArray(arrThree))
+console.log(solution.topKFrequent(arrOne, kOne))
+console.log(solution.topKFrequent(arrTwo, kTwo))
